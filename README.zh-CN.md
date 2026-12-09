@@ -36,6 +36,10 @@
 | 帧率统计 / 帮助 | `F` / `H` |
 | 静音 / 音量 / 亮度 | `M` / `-` `=` / `[` `]` |
 
+## 网页一键刷机
+
+不用装任何工具：用电脑上的 Chrome / Edge 打开 **[winzipsdo.github.io/cardputer-jet](https://winzipsdo.github.io/cardputer-jet/)**，插上 Cardputer-Adv，点 **连接并刷机** 即可。也可以到 [Releases](https://github.com/winzipsdo/cardputer-jet/releases) 下载编译好的固件（`*-factory.bin` 烧到 `0x0`）。
+
 ## 构建与烧录
 
 需要 [PlatformIO](https://platformio.org/)。

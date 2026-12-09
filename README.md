@@ -36,6 +36,10 @@ Hold the Cardputer in landscape. While **HOLD STILL** is shown at the start, kee
 | FPS stats / help | `F` / `H` |
 | Mute / volume / brightness | `M` / `-` `=` / `[` `]` |
 
+## Flash from your browser
+
+No toolchain needed: open **[winzipsdo.github.io/cardputer-jet](https://winzipsdo.github.io/cardputer-jet/)** in desktop Chrome or Edge, plug in the Cardputer-Adv and click **Install**. Prebuilt `.bin` files are also on the [Releases](https://github.com/winzipsdo/cardputer-jet/releases) page (`*-factory.bin` goes to `0x0`).
+
 ## Build and flash
 
 Requires [PlatformIO](https://platformio.org/).
